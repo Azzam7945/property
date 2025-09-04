@@ -1,0 +1,15 @@
+{
+    "The :attribute must contain at least one letter.": "يجب أن يحتوي :attribute على حرف واحد على الأقل.",
+    "The :attribute must contain at least one number.": "يجب أن يحتوي :attribute على رقم واحد على الأقل.",
+    "The :attribute must contain at least one symbol.": "يجب أن يحتوي :attribute على رمز واحد على الأقل.",
+    "The :attribute must contain at least one uppercase and one lowercase letter.": "يجب أن يحتوي :attribute على حرف كبير وحرف صغير على الأقل.",
+    "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "لقد ظهرت القيمة المُعطاة لـ :attribute في تسريب بيانات. يرجى اختيار قيمة مختلفة لـ :attribute.",
+   "registration_success": "تم التسجيل بنجاح",
+  "invalid_credentials": "بيانات الاعتماد غير صحيحة",
+  "account_inactive": "الحساب غير نشط",
+  "login_success": "تم تسجيل الدخول بنجاح",
+  "user_not_found": "المستخدم غير موجود",
+  "logout_successfully": "تم تسجيل الخروج بنجاح",
+  "updated_successfully": "تم التحديث بنجاح",
+  "data_reterived_successfully":"تم استرجاع البيانات بنجاح"
+}

@@ -1,0 +1,15 @@
+{
+    "The :attribute must contain at least one letter.": "The :attribute must contain at least one letter.",
+    "The :attribute must contain at least one number.": "The :attribute must contain at least one number.",
+    "The :attribute must contain at least one symbol.": "The :attribute must contain at least one symbol.",
+    "The :attribute must contain at least one uppercase and one lowercase letter.": "The :attribute must contain at least one uppercase and one lowercase letter.",
+    "The given :attribute has appeared in a data leak. Please choose a different :attribute.": "The given :attribute has appeared in a data leak. Please choose a different :attribute.",
+    "registration_success": "Registration successful",
+    "invalid_credentials": "Invalid credentials",
+    "account_inactive": "Account unactive",
+    "login_success": "Login successful",
+    "user_not_found": "User not found",
+    "logout_successfully": "Logout successfully",
+    "updated_successfully": "Updated successfully",
+    "data_reterived_successfully":"Data Reterived Successfully"
+}

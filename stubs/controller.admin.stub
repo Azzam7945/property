@@ -1,0 +1,16 @@
+<?php
+
+namespace {{ namespace }};
+
+use {{ rootNamespace }}Http\Controllers\Controller;
+
+class {{ class }} extends BaseController
+{
+   public function __construct()
+    {
+        $modelName = '';
+        $redirectRoute = '.index';
+        $viewPath = 'admin.';
+        $this->service = new Service($modelName, $redirectRoute, $viewPath);
+    }
+}
